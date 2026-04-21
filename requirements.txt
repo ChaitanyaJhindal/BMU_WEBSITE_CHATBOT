@@ -1,0 +1,9 @@
+chromadb
+pandas
+sentence-transformers
+scikit-learn
+numpy
+trafilatura
+requests
+python-dotenv
+tqdm
